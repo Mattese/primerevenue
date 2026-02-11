@@ -1,3 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer components {
+  .heading-h3 {
+    @apply text-base text-primary font-semibold;
+  }
+}
