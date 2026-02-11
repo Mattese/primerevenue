@@ -26,7 +26,7 @@ const Alert = ({ icon, heading, message, onClose, actions = [] }: AlertProps) =>
 
   return (
     <div
-      className={`w-[744px] h-[150px] rounded-md border p-4 flex flex-col gap-3 bg-primary-bg border-primary-border`}
+      className={`max-w-[744px] rounded-md border p-4 flex flex-col gap-3 bg-primary-bg border-primary-border`}
     >
       <div className="flex items-start justify-between">
         <div className="flex items-center gap-2">
