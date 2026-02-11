@@ -18,17 +18,18 @@ const variants: Record<ButtonProps["variant"] & string, string> = {
   outline: `${commonVariants} bg-transparent hover:bg-primary-bg`,
 };
 
-export default function Button({
+const Button = ({
   children,
   variant = "primary",
   className = "",
   icon,
   ...props
-}: ButtonProps) {
+}: ButtonProps) => {
   return (
     <button className={`${baseStyles} ${variants[variant]} ${className}`} {...props}>
       {icon && <img src={icon} alt="" className="w-3 h-3" />}
       {children}
     </button>
   );
-}
+};
+export default Button;

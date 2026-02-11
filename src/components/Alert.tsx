@@ -14,13 +14,7 @@ interface AlertProps {
   }[];
 }
 
-export default function Alert({
-  icon,
-  heading,
-  message,
-  onClose,
-  actions = [],
-}: AlertProps) {
+const Alert = ({ icon, heading, message, onClose, actions = [] }: AlertProps) => {
   const [isVisible, setIsVisible] = useState(true);
 
   const handleClose = () => {
@@ -61,4 +55,6 @@ export default function Alert({
       </div>
     </div>
   );
-}
+};
+
+export default Alert;
